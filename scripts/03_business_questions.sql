@@ -33,3 +33,13 @@ SELECT *
 FROM sales_orders
 ORDER BY unit_price DESC,order_date;
 GO
+
+-- Q6: Calculate the total amount of each order
+SELECT order_id,
+       order_date,
+       customer_name,
+       quantity,
+       unit_price,
+       quantity * unit_price AS total_amount
+FROM sales_orders;
+GO
