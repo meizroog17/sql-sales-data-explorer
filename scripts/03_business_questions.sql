@@ -43,3 +43,10 @@ SELECT order_id,
        quantity * unit_price AS total_amount
 FROM sales_orders;
 GO
+
+-- Q7: Count how many orders each region has
+SELECT region,
+       COUNT(*) AS total_orders
+FROM sales_orders
+GROUP BY region;
+GO
