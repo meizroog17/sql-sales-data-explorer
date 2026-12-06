@@ -14,3 +14,10 @@ SELECT *
 FROM sales_orders
 WHERE quantity > 2;
 GO
+
+-- Q3: Show Bikes orders from the East region
+SELECT *
+FROM sales_orders
+WHERE region = 'East'
+  AND category = 'Bikes';
+GO
