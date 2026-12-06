@@ -21,3 +21,9 @@ FROM sales_orders
 WHERE region = 'East'
   AND category = 'Bikes';
 GO
+
+-- Q4: Show all orders placed in February 2025
+SELECT *
+FROM sales_orders
+WHERE order_date BETWEEN '2025-02-01' AND '2025-02-28';
+GO
