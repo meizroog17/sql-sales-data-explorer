@@ -1,8 +1,13 @@
 
 -- Project 1: Sales Data Explorer
 -- Step 2: Load 20 sample orders into sales_orders
+-- This script can be run more than once: it clears the table first.
 
 USE SalesExplorer;
+GO
+
+-- Remove any existing rows so the data is never duplicated
+DELETE FROM sales_orders;
 GO
 
 INSERT INTO sales_orders
