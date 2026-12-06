@@ -65,5 +65,14 @@ FROM sales_orders
 GROUP BY region
 ORDER BY avg_order_value DESC;
 GO
+  
+-- Q10: Show the top 3 customers by total revenue
+SELECT TOP 3
+       customer_name,
+       SUM(quantity * unit_price) AS total_revenue
+FROM sales_orders
+GROUP BY customer_name
+ORDER BY total_revenue DESC;
+GO
 ORDER BY total_revenue DESC;
 GO
