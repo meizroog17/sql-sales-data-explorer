@@ -27,3 +27,9 @@ SELECT *
 FROM sales_orders
 WHERE order_date BETWEEN '2025-02-01' AND '2025-02-28';
 GO
+
+-- Q5: Show all orders from the highest unit price to the lowest
+SELECT *
+FROM sales_orders
+ORDER BY unit_price DESC,order_date;
+GO
