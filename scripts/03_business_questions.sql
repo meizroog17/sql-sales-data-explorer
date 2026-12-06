@@ -50,3 +50,11 @@ SELECT region,
 FROM sales_orders
 GROUP BY region;
 GO
+
+-- Q8: Show the total revenue of each product category
+SELECT category,
+       SUM(quantity * unit_price) AS total_revenue
+FROM sales_orders
+GROUP BY category
+ORDER BY total_revenue DESC;
+GO
