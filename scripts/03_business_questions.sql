@@ -56,5 +56,14 @@ SELECT category,
        SUM(quantity * unit_price) AS total_revenue
 FROM sales_orders
 GROUP BY category
+
+
+-- Q9: Show the average order value of each region
+SELECT region,
+       ROUND(AVG(quantity * unit_price), 2) AS avg_order_value
+FROM sales_orders
+GROUP BY region
+ORDER BY avg_order_value DESC;
+GO
 ORDER BY total_revenue DESC;
 GO
